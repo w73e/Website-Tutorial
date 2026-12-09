@@ -1,4 +1,5 @@
 ---
+const pageTitle = "Micah Wolter - Blog";
 ---
 
 <html lang="en">
@@ -8,12 +9,12 @@
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Micah - Blog</title>
+		<title>{pageTitle}</title>
 	</head>
 	<body>
 		<a href="/about">About</a><br>
         <a href="/">Home</a>
-		<h1>This is my badass blog</h1>
+		<h1>{pageTitle}</h1>
         <p>Buckle up! Here are my blog posts</p>
         <ul>
           <li><a href="/posts/post-1/">Post 1</a></li>
