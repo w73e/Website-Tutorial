@@ -9,5 +9,5 @@ pubDate: 2022-07-15
 tags: ["astro", "learning in public", "setbacks", "community"]
 ---
 <a href="/">Home</a><br>
-<a href="/blog">Blog</a>
+<a href="/blog">Blog</a><br>
 It wasn't always smooth sailing, but I'm enjoying building with Astro. And, the [Discord community](https://astro.build/chat) is really friendly and helpful!
