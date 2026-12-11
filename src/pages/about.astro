@@ -1,74 +1,56 @@
 ---
+import BaseLayout from '../layouts/BaseLayout.astro';
 import '../styles/global.css';
 import Header from '../components/header.astro';
 import Footer from '../components/footer.astro';
 
-
-
 const pageTitle = "Micah Wolter - About";
-
 const identity = {
   firstName: "Micah",
   country: "America",
   occupation: "Field Tech",
   hobbies: ["photography", "Brain Puzzles", "Learning"],
 };
-
 const skills = ["Excel", "Other", "Other 2", "Other 3", "Other 4", "Other 5"];
 const happy = true;
 const finished = false;
 const goal = 3;
-
 const skillColor = "white";
 const fontWeight = "italic";
 const textCase = "uppercase";
+
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>{pageTitle}</title>
-        <style define:vars={{skillColor, fontWeight, textCase}}>
-            h1 {
-                color: rgb(11, 64, 91);
-                font-size: 4rem;
-            }
-            .skill {
-                color: var(--skillColor);
-                font-weight: var(--fontWeight);
-                text-transform: var(--textCase);
-            }
-        </style>
-	</head>
-	<body>
-       	<Header />
-		<h1>{pageTitle}</h1>
-        <p>My name is Micah and I am currently learning how to develop websites using astro!</p>
-        <p>I am not learning this for a job, or for a resume, but for the love of learning!</p>
-        <p>I love learning new things and experimenting with different tech!</p>
-        <p>I started this website on December 8th, 2026</p>
-        <p>Here are a few facts about me:</p>
-        <ul>
-            <li>My name is {identity.firstName}.</li>
-            <li>I live in {identity.country} and I work as a {identity.occupation}.</li>
-            {identity.hobbies.length >= 2 &&
-            <li>Two of my hobbies are: {identity.hobbies[0]} and {identity.hobbies[1]}</li>
-            }
-        </ul>
-        <p>My skills are:</p>
-        <ul>
-            {skills.map((skill) => <li class="skill">{skill}</li>)}
-        </ul>
-        {happy && <p>I am happy to be learning Astro!</p>}
-        {finished && <p>I finished this tutorial!</p>}
-        {goal === 3 ? <p>My goal is to finish in 3 days.</p> : <p>My goal is not 3 days.</p>}
-            <Footer />
-            <script>
-		         import "../scripts/menu.js";
-  		    </script>
-	</body>
-</html>
+<BaseLayout pageTitle={pageTitle}>
+        
+    <style is:global define:vars={{skillColor, fontWeight, textCase}}>
+        h1 {
+            color: rgb(11, 64, 91);
+            font-size: 4rem;
+        }
+        .skill {
+            color: var(--skillColor);
+            font-weight: var(--fontWeight);
+            text-transform: var(--textCase);
+        }
+    </style>
+    <p>My name is Micah and I am currently learning how to develop websites using astro!</p>
+    <p>I am not learning this for a job, or for a resume, but for the love of learning!</p>
+    <p>I love learning new things and experimenting with different tech!</p>
+    <p>I started this website on December 8th, 2026</p>
+    <p>Here are a few facts about me:</p>
+    <ul>
+        <li>My name is {identity.firstName}.</li>
+        <li>I live in {identity.country} and I work as a {identity.occupation}.</li>
+        {identity.hobbies.length >= 2 &&
+        <li>Two of my hobbies are: {identity.hobbies[0]} and {identity.hobbies[1]}</li>
+        }
+    </ul>
+    <p>My skills are:</p>
+    <ul>
+        {skills.map((skill) => <li class="skill">{skill}</li>)}
+    </ul>
+    {happy && <p>I am happy to be learning Astro!</p>}
+    {finished && <p>I finished this tutorial!</p>}
+    {goal === 3 ? <p>My goal is to finish in 3 days.</p> : <p>My goal is not 3 days.</p>}
+</BaseLayout>
