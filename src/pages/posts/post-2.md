@@ -2,13 +2,12 @@
 layout: ../../layouts/MarkdownPostLayout.astro
 
 title: My Second Blog Post
-author: Astro Learner
 description: "After learning some Astro, I couldn't stop!"
 image:
     url: "https://docs.astro.build/assets/arc.webp"
     alt: "The Astro logo on a dark background with a purple gradient arc."
-pubDate: 2022-07-08
-tags: ["astro", "blogging", "learning in public", "successes"]
+pubDate: 2026-12-11
+tags: ["Getting Better", "Blog", "Learning"]
 ---
 
-After a successful first week learning Astro, I decided to try some more. I wrote and imported a small component from memory!
+This is my second blog.  I am just filling it out for the sake of filling it out.  I started making this website on December 7, 2026.  Today is December 11 of the same year.  I am nearly done with the tutorial and I am very excited.  I have a lot of plans for my website that I look forward to implementing!
