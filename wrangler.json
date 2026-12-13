@@ -1,0 +1,5 @@
+{
+  "name": "website-tutorial",
+  "compatibility_date": "2026-12-12",
+  "assets": { "directory": "./dist" }
+}
