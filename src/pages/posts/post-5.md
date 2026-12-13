@@ -28,6 +28,10 @@ I actually don't really understand what each of these steps does yet, but all I 
 
 Oh yeah, I forgot to mention that the Netlify site actually did end up updating and still works just fine(indicating that my code is fine, and the problem lies withing Cloudflare).
 
-The first thing I am trying is updating VS Code(my code editor).  VS Code contains my Astro extension, and maybe it needed to update to send the correct code to Cloudflare.  I tried that, and that did noting, no surprise I guess.  I asked the native AI agent on cloudflare to check out the problem and tell me what might have gone wrong, it said to add a folder 
+The first thing I am trying is updating VS Code(my code editor).  VS Code contains my Astro extension, and maybe it needed to update to send the correct code to Cloudflare.  I tried that, and that did noting, no surprise I guess.  
 
-I also hope to figure out how to add custom photos to each blog post instead of the normal Astro photos
+I don't really understand what the problem is yet.  What I do know is that the code in my other Git repo _does_ work with Cloudflare, and that this code does not.  So I do think it is actually a code problem, but more specifically a code problem that shouldn't really be too hard to fix, since worst case scenario I should be able to just compare the two and migrate over the important stuff.  
+
+I don't have any more time right now, but I will work on this maybe tomorrow or later today and see if i can figure it out.
+
+I also hope to figure out how to add custom photos to each blog post instead of the normal Astro photos soon, that would be cool.
