@@ -1,19 +1,30 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import BlogPost from '../../components/BlogPost.astro';
 
 export async function getStaticPaths() {
+  const allPosts = Object.values(import.meta.glob('../posts/*.md', { eager: true }));
+
   return [
-    { params: { tag: "astro" } },
-    { params: { tag: "successes" } },
-    { params: { tag: "community" } },
-    { params: { tag: "blogging" } },
-    { params: { tag: "setbacks" } },
-    { params: { tag: "learning in public" } },
+    { params: { tag: "Learning" }, props: { posts: allPosts } },
+    { params: { tag: "Beginning" }, props: { posts: allPosts } },
+    { params: { tag: "Setbacks" }, props: { posts: allPosts } },
+    { params: { tag: "Getting Better" }, props: { posts: allPosts } },
+    { params: { tag: "Successes" }, props: { posts: allPosts } },
+    { params: { tag: "Struggles" }, props: { posts: allPosts } },
   ];
 }
 
 const { tag } = Astro.params;
+const { posts } = Astro.props as { posts: any[] };
+const filteredPosts = posts.filter((post: any) => post.frontmatter.tags?.includes(tag));
+
+
 ---
 <BaseLayout pageTitle={tag}>
   <p>Posts tagged with {tag}</p>
+   <ul>
+        {filteredPosts.map((post: any) => <BlogPost url={post.url} title={post.frontmatter.title}/>)}
+
+  </ul>
 </BaseLayout>

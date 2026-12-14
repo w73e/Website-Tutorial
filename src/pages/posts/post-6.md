@@ -6,7 +6,7 @@ image:
     url: "https://docs.astro.build/default-og-image.png"
     alt: "The word astro against an illustration of planets and stars."
 pubDate: 2026-12-13
-tags: ["Netlify", "CLoudflare","Struggles"]
+tags: ["Astro Project", "Netlify", "CLoudflare","Struggles"]
 ---
 
 Yoooooooooo

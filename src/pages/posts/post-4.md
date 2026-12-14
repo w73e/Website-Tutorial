@@ -6,7 +6,7 @@ image:
     url: "https://docs.astro.build/default-og-image.png"
     alt: "The word astro against an illustration of planets and stars."
 pubDate: 2026-12-11
-tags: ["astro", "successes","Getting There"]
+tags: ["Astro Project", "astro", "successes","Getting There"]
 ---
 
 I have been using Notebook LM to help me get a grasp on how to use Astro and how to post a website online.  It has been a great resource so far, and it is by far my favorite AI.  

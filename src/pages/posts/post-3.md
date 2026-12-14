@@ -7,7 +7,7 @@ image:
     url: "https://docs.astro.build/assets/rays.webp"
     alt: "The Astro logo on a dark background with rainbow rays."
 pubDate: 2026-12-11
-tags: ["Struggle", "Learning", "setbacks", "community"]
+tags: ["Astro Project", "Struggle", "Learning", "setbacks", "community"]
 ---
 
 This whole process has been very fun and I look foward to how I will customize my webiste in the future.  I plan on putting all of my photos on the website and organizing it all nice.
