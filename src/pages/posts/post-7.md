@@ -4,7 +4,7 @@ title: Adding tags
 description: "Learning how to add tags to my blog posts and have a tag search type function"
 image:
     url: "https://images.w73e.com/August%2031%2C%202022/000004020017.jpg"
-    alt: "The word astro against an illustration of planets and stars."
+    alt: "The first photo of mine on my website!! This is me and some friends on top of half dome!"
 pubDate: 2026-12-14
 tags: ["Astro Project", "Astro Tags","Learning"]
 ---
