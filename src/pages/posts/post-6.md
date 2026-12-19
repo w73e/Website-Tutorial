@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/MarkdownPostLayout.astro
-title: I did it!
+title: How I am running my code through Cloudflare
 description: "I successfully put this code on my domain through Cloudflare!"
 image:
     url: "https://docs.astro.build/default-og-image.png"
