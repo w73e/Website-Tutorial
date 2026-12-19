@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/MarkdownPostLayout.astro
-title: How I am running my code through Cloudflare
+title: 6 - How I am running my code through Cloudflare
 description: "I successfully put this code on my domain through Cloudflare!"
 image:
     url: "https://docs.astro.build/default-og-image.png"
@@ -27,7 +27,7 @@ This didn't work, and this is where I got stuck a couple days ago as well as ear
 sudo npm install --global cf
 ```
 
-The terminal then gave a warning telling me that I hadn't allowed some of the scripts to install, which to be honest, I didn't know what that really meant or how to fix it. But thankfully, terminal also reccomended me this code to fix that problem!
+The terminal then gave a warning telling me that I hadn't allowed some of the scripts to install, which to be honest, I didn't know what that really meant or how to fix it. But thankfully, terminal also recommended me this code to fix that problem!
 
 ```
 npm config set allow-scripts=workerd --location=user
@@ -41,10 +41,10 @@ The next thing I tried to do was start a dev server of my code, so I could see t
 npx cf dev
 ```
 
-The terminal told me I couldn't do that because my Astro version was too old(I think I accidentally downgraded my Astro version when I was changing random settings and stuff tring to get this to work, oops).  So I ran a command to update Astro, and then tried starting the dev server again and it worked!!  I was feeling very hopeful at this point..
+The terminal told me I couldn't do that because my Astro version was too old(I think I accidentally downgraded my Astro version when I was changing random settings and stuff trying to get this to work, oops).  So I ran a command to update Astro, and then tried starting the dev server again and it worked!!  I was feeling very hopeful at this point..
 
 So I committed and synced my changes in VS Code(This saves the code and sends it to my Github repository), went to Cloudflare and created a worker, connected it to my Git repo, and fired it up.  To my pleasure and surprise, all the steps went through and worked!!  I connected my domain to this worker, and I opened up a new tab and typed in w73e.com, and lo and behold, my very own website came to life in front of my eyes.
 
-I had finally done it, I have my own website, made from scratch, on my domain!  I bought this domain I think a little over a year ago and did nothing with it, other than tie some emails to it so I could have a cool cutsom email.  I am super happy to finally have my website running on my domain, and I really look forward to continuing through the Astro tutorial!
+I had finally done it, I have my own website, made from scratch, on my domain!  I bought this domain I think a little over a year ago and did nothing with it, other than tie some emails to it so I could have a cool custom email.  I am super happy to finally have my website running on my domain, and I really look forward to continuing through the Astro tutorial!
 
 'Til next time!

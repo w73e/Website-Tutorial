@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/MarkdownPostLayout.astro
 
-title: 'My First Blog Post'
+title: 1 - My First Blog Post
 pubDate: 2026-12-11
 description: 'This is the first post of my new Astro blog.'
 image:

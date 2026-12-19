@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/MarkdownPostLayout.astro
-title: Adding my Astro code to my actual website!
+title: 5 - Adding my Astro code to my actual website!
 description: "Moving this website off Netlify, and onto my domain(W73E) with Cloudflare!"
 image:
     url: "https://docs.astro.build/default-og-image.png"
@@ -15,7 +15,7 @@ A couple days ago, I made some progress in the tutorial and made some updates to
 
 Yesterday, I got the idea(not necessarily thinking this would fix the issue), to finally switch over from Netlify and put it on my domain.  So I got started.  I deleted the worker that had been putting different HTML on my domain, and I cleared the DNS settings that were related to that old worker.  I then started a new worker and set it to post _this_ astro code onto my domain.  I ran into some weird problems, and it couldn't post.  
 
-Cloudflare does this thing named "build" when you want to post a website.  As far as I understand, building a website is basically the process of taking the code that I have written, and then applying it to the computer that is publically available, or something.  Anyways, I set out to build the code.  Building is made up of 5 steps:
+Cloudflare does this thing named "build" when you want to post a website.  As far as I understand, building a website is basically the process of taking the code that I have written, and then applying it to the computer that is publicly available, or something.  Anyways, I set out to build the code.  Building is made up of 5 steps:
 <ol>
 <li> Initializing
 <li> Cloning

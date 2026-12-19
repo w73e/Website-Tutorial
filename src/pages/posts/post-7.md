@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/MarkdownPostLayout.astro
-title: Adding tags
+title: 7 - Adding tags
 description: "Learning how to add tags to my blog posts and have a tag search type function"
 image:
     url: "https://images.w73e.com/August%2031%2C%202022/000004020017.jpg"
@@ -48,7 +48,7 @@ const filteredPosts = posts.filter((post: any) => post.frontmatter.tags?.include
 
 The import base layout line brings in the base layout, which includes the styles, the navigation buttons, and fonts and good stuff like that.  It's literally just the base layout that all of my pages use.
 
-The import blogpost line - I think - brings in the name and URL of each of my blogposts, and gets them ready to be links on the page if they are requested.
+The import blogpost line - I think - brings in the name and URL of each of my blogpost, and gets them ready to be links on the page if they are requested.
 
 When something is imported, it doesn't mean that it will be used on the site, but it does mean it's ready to be called for on that page.  The page is otherwise blind to the rest of the code and cannot call for any information that has not been imported.
 

@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/MarkdownPostLayout.astro
-title: Uploading Images To Cloud
-description: "Learning how to upload film images to Cloudlfare R2 bucket!!"
+title: 8 - Uploading Images To Cloud
+description: "Learning how to upload film images to cloudflare R2 bucket!!"
 image:
     url: "https://images.w73e.com/August%2031%2C%202022/000004020020.jpg"
     alt: "The second photo of mine on my website!! This is Dev!"
@@ -10,9 +10,9 @@ tags: ["Astro Project", "Cloudflare", "R2", "Photos", "Online Storage"]
 ---
 Hello everyone!!
 
-Since my last post, I have gotted what feels like quite a bit done.  My last post was about Astro tags and followed me through a little bit of my journey building this website.  This post, however, is going off the script of the Astro tutorial a little bit.
+Since my last post, I have gotten what feels like quite a bit done.  My last post was about Astro tags and followed me through a little bit of my journey building this website.  This post, however, is going off the script of the Astro tutorial a little bit.
 
-You might have noticed that each of my blog posts has a little photo attatched, and most of them are little Astro photos.  Well, today's goal was to figure out how to upload my own photos and use them on my website.  You might have noticed already, but I figured it out and am already implementing that change in my posts!  
+You might have noticed that each of my blog posts has a little photo attached, and most of them are little Astro photos.  Well, today's goal was to figure out how to upload my own photos and use them on my website.  You might have noticed already, but I figured it out and am already implementing that change in my posts!  
 
 I am not finished with this process of uploading photos - as I will explain in further detail later - but I am well on my way and am feeling very encouraged and excited about my progress so far!
 
@@ -51,7 +51,7 @@ After I got home from work, I checked it and found that it took about 5 hours to
 __The Third Problem__
 
 I looked into some of the files and I found some of them had a file format named "application/octet-stream"
-and a lot of files(including individual .jpg photos) had a size of 4.1kb.  I found the file size weird especially because the photos were all 10-20MB originally, and I found it wierd that so many files all had the same size. 
+and a lot of files(including individual .jpg photos) had a size of 4.1kb.  I found the file size weird especially because the photos were all 10-20MB originally, and I found it weird that so many files all had the same size. 
 
 Each file(including the application/octet-stream files and the .jpg files) has its own link that I can open to access the photo. I tried opening the URL for some of the 4.1kb files, and none of them worked!  I got a question mark emoji instead.  
 

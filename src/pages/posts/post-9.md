@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/MarkdownPostLayout.astro
-title: calculating how many files got corrupted
+title: 9 - Calculating how many files got corrupted
 description: "My massive photos upload into R2 storage messed up and some files got corrupted! today I am figuring out how many"
 image:
     url: "https://images.w73e.com/August%2031%2C%202022/000004020001.jpg"
@@ -13,7 +13,7 @@ Good evening friends,
 
 It is currently about 10:30 pm on a friday night and I am a little restless, so I figured I would spend a little time figuring out how many of the photos I uploaded got corrupted.
 
-When I ran the upload a few days ago, I knew that I was uploading about 1,350 photos.  Each photo was pretty much between 10-20 MB as far as I could tell.  Well, when the upload finished I checked the R2 bucket and found some weird and suspicious occurences.  The first thing that I noticed was that there were these weird file types called "application/octet-stream."  I had never heard of this, and found it odd considering I was really only uploading jpeg files(with one caveat that I will bring up later in this post).  I looked up the file type and was told that this pretty much meant that it was just a random or unknown file type that couldn't be deciphered.  
+When I ran the upload a few days ago, I knew that I was uploading about 1,350 photos.  Each photo was pretty much between 10-20 MB as far as I could tell.  Well, when the upload finished I checked the R2 bucket and found some weird and suspicious occurrences.  The first thing that I noticed was that there were these weird file types called "application/octet-stream."  I had never heard of this, and found it odd considering I was really only uploading jpeg files(with one caveat that I will bring up later in this post).  I looked up the file type and was told that this pretty much meant that it was just a random or unknown file type that couldn't be deciphered.  
 
 Another thing I noticed was those files were listed as being 4.1 kb.  Every single application/octet-stream file was 4.1 kb with no exceptions.  There were also some jpeg files with the same size, and none of those files seemed to contain an actual photo.  It's as if only the metadata got uploaded but the really important stuff(the photo itself) didn't upload. I don't know that for sure, but that's kind of my theory.  
 
@@ -37,7 +37,7 @@ I got back a long list of results, but it didn't tell me the total count.  I the
 
 This code is really the same but instead of giving me the crazy long list it only counted each item and returned a total.  The total I got was 1,627.  So now I know that there are 1,627 files that have a size between 4 kb and 5 kb.  I am very confident that every file with that size is bad.  
 
-If I subtract that number from my total object count in my bucket, I get 1,581.  I found this to be an odd number.  I thought I had uploaded about 1,350 photos.  I did some digging and counted how many .jpg files were in my hardrive that I uploaded out of.  I got exactly 1,581!!  Apparently I had uploaded way more photos than I thought I did, and now I know that I can easily delete all the trash files in my R2 bucket and keep all 1,581 good files.
+If I subtract that number from my total object count in my bucket, I get 1,581.  I found this to be an odd number.  I thought I had uploaded about 1,350 photos.  I did some digging and counted how many .jpg files were in my harddrive that I uploaded out of.  I got exactly 1,581!!  Apparently I had uploaded way more photos than I thought I did, and now I know that I can easily delete all the trash files in my R2 bucket and keep all 1,581 good files.
 
 I ran this code to delete all files in my R2 bucket between 4 kb and 5 kb:
 
