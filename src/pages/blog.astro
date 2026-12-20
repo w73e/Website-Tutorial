@@ -6,7 +6,8 @@ import BlogPost from '../components/BlogPost.astro';
 
 
 const pageTitle = "Micah Wolter - Blog";
-const allPosts = Object.values(import.meta.glob('./posts/*.md', { eager: true }));
+const allPosts = Object.values(import.meta.glob('./posts/*.md', { eager: true }))
+	.sort((a: any, b: any) => new Date(b.frontmatter.pubDate).getTime() - new Date(a.frontmatter.pubDate).getTime());
 
 
 ---

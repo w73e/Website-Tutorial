@@ -2,7 +2,7 @@
 layout: ../../layouts/MarkdownPostLayout.astro
 
 title: 1 - My First Blog Post
-pubDate: 2026-12-11
+pubDate: 2026-12-8
 description: 'This is the first post of my new Astro blog.'
 image:
     url: 'https://docs.astro.build/assets/rose.webp'

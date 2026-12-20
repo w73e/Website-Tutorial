@@ -5,7 +5,7 @@ description: "Moving this website off Netlify, and onto my domain(W73E) with Clo
 image:
     url: "https://docs.astro.build/default-og-image.png"
     alt: "The word astro against an illustration of planets and stars."
-pubDate: 2026-12-13
+pubDate: 2026-12-12
 tags: ["Astro Project", "Netlify", "CLoudflare","Struggles"]
 ---
 

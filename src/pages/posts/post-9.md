@@ -37,7 +37,7 @@ I got back a long list of results, but it didn't tell me the total count.  I the
 
 This code is really the same but instead of giving me the crazy long list it only counted each item and returned a total.  The total I got was 1,627.  So now I know that there are 1,627 files that have a size between 4 kb and 5 kb.  I am very confident that every file with that size is bad.  
 
-If I subtract that number from my total object count in my bucket, I get 1,581.  I found this to be an odd number.  I thought I had uploaded about 1,350 photos.  I did some digging and counted how many .jpg files were in my harddrive that I uploaded out of.  I got exactly 1,581!!  Apparently I had uploaded way more photos than I thought I did, and now I know that I can easily delete all the trash files in my R2 bucket and keep all 1,581 good files.
+If I subtract that number from my total object count in my bucket, I get __1,581__.  I found this to be an odd number.  I thought I had uploaded about 1,350 photos.  I did some digging and counted how many .jpg files were in my harddrive that I uploaded out of.  I got exactly 1,581!!  Apparently I had uploaded way more photos than I thought I did, and now I know that I can easily delete all the trash files in my R2 bucket and keep all 1,581 good files.
 
 I ran this code to delete all files in my R2 bucket between 4 kb and 5 kb:
 
