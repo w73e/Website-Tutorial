@@ -3,7 +3,7 @@ layout: ../../layouts/MarkdownPostLayout.astro
 title: 9 - Calculating how many files got corrupted
 description: "My massive photos upload into R2 storage messed up and some files got corrupted! today I am figuring out how many"
 image:
-    url: "https://images.w73e.com/August%2031%2C%202022/000004020001.jpg"
+    url: "https://database.w73e.com/2026.12.13_2/000062060026.jpg"
     alt: "A random photo I chose to use as the cover for this blogpost!"
 pubDate: 2026-12-18
 tags: ["Astro Project", "Cloudflare", "R2", "Photos", "Corrupted Files"]

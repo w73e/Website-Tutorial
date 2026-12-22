@@ -3,7 +3,7 @@ layout: ../../layouts/MarkdownPostLayout.astro
 title: 10 - Organizing my photos in R2
 description: "Organizing my photos in R2"
 image:
-    url: "https://images.w73e.com/June%204%2C%202022/000067600027.jpg"
+    url: "https://database.w73e.com/2026.12.13_2/000062060017.jpg"
     alt: "A random photo I chose to use as the cover for this blogpost!"
 pubDate: 2026-12-19
 tags: ["Astro Project", "Cloudflare", "R2", "Photos", "Organizing"]

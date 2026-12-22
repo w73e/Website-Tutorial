@@ -3,8 +3,8 @@ layout: ../../layouts/MarkdownPostLayout.astro
 title: 6 - How I am running my code through Cloudflare
 description: "I successfully put this code on my domain through Cloudflare!"
 image:
-    url: "https://docs.astro.build/default-og-image.png"
-    alt: "The word astro against an illustration of planets and stars."
+    url: "https://database.w73e.com/2026.12.13_2/000062060033.jpg"
+    alt: "A random photo I chose to use as the cover for this blogpost!"
 pubDate: 2026-12-13
 tags: ["Astro Project", "Netlify", "CLoudflare","Struggles"]
 ---

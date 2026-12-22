@@ -3,8 +3,8 @@ layout: ../../layouts/MarkdownPostLayout.astro
 title: 8 - Uploading Images To Cloud
 description: "Learning how to upload film images to cloudflare R2 bucket!!"
 image:
-    url: "https://images.w73e.com/August%2031%2C%202022/000004020020.jpg"
-    alt: "The second photo of mine on my website!! This is Dev!"
+    url: "https://database.w73e.com/2026.12.13_2/000062060012.jpg"
+    alt: "A random photo I chose to use as the cover for this blogpost!"
 pubDate: 2026-12-15
 tags: ["Astro Project", "Cloudflare", "R2", "Photos", "Online Storage"]
 ---

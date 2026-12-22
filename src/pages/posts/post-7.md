@@ -3,8 +3,8 @@ layout: ../../layouts/MarkdownPostLayout.astro
 title: 7 - Adding tags
 description: "Learning how to add tags to my blog posts and have a tag search type function"
 image:
-    url: "https://images.w73e.com/August%2031%2C%202022/000004020017.jpg"
-    alt: "The first photo of mine on my website!! This is me and some friends on top of half dome!"
+    url: "https://database.w73e.com/2026.12.13_2/000062060028.jpg"
+    alt: "A random photo I chose to use as the cover for this blogpost!"
 pubDate: 2026-12-14
 tags: ["Astro Project", "Astro Tags","Learning"]
 ---
