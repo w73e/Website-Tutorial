@@ -27,4 +27,12 @@ I am already going to go a little off script and I hope you'll forgive me for th
 
 I started going through the duplicates.  I wanted to make sure that they were all cleaned up before going through any other steps.  I was able to pretty quickly see that some of them were perfectly exact duplicates.  I will move all the good photos to a new album excluding any duplicates, and for those perfectly exact duplicates I will have Terminal arbitrarily pick one to add to the new album.  Any duplicate pairs that had different date and times, I would have the program pick the older one, and for the remainder of the duplicates, I had the program flag them and I went through them manually and picked one to keep and one to except from the album. 
 
- I then ran some code that would compare this new "All Film Photos" album on apple photos to my harddrive.  The goal of this is to figure out what photos my harddrive is missing.  It came back with a list of photos, and I sent a command to make a new album on Apple photos that contains just those missing photos.  I sent another command to download those photos and insert them into the harddrive in the folders they belong in.  
+ I then ran some code that would compare this new "All Film Photos" album on apple photos to the complete list of files on my harddrive.  The goal of this is to figure out what photos my harddrive is missing.  It came back with a list of missing photos, and I sent a command to make a new album on Apple photos that contains just those missing photos.  I sent another command to download those photos and insert them into the harddrive in the folders they belong in.  After that step completed, I had now officially gotten my harddrive up to date with all the right photos, no duplicates, and organized exactly how I wanted them and in a way that would make the rest of the website building process smooth.
+
+__Step 2-5__
+I decided that instead of trying to edit my R2 bucket to match my newly organized harddrive, I would delete the bucket and make a new one, uploading the contents of my harddrive again now that it was how I wanted it.  That was just an overnight process and was way easier.  
+
+__Step 6__
+With my new bucket, came new links to access the photos online, so I went through my previous posts and updated the photos with the new links.
+
+This concludes my efforts in updating and organizing my photos in R2, but in the next post I will go into detail about a problem that exists within R2 storage and how I solved it!
