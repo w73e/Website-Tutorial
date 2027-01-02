@@ -15,4 +15,7 @@ It is the day after christmas and I have a little bit of time to learn more abou
 
 The first thing I will do is make a new page for this index function.  I made a page under my src/tags folder called index.astro.  I gave the page my base page layout which will basically format the page to match the rest of the pages and have the same things(like the navigation menu).  
 
-This is a work in progress, I will finish more later!
+I took a break from working on this over the Christmas week(super busy week), and I am just now getting back to it, today is January 1st, 2027!
+
+Now I have to add content to my tags page, I am going to try to add a function that automatically searches every blog post, pulls all the tags from each, and generates links for each tag that point to a new page generated automatically for that specific tag.
+
